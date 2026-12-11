@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A linguagem de estilos que transforma a estrutura em uma experiência visual.">
+  <title>CSS | WikiDev</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span aria-hidden="true" class="brand-icon">W.</span><span>WikiDev<small>Enciclopédia da Web</small></span></a><span class="edition">EDIÇÃO 01 · FUNDAMENTOS</span></div></header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Artigos da enciclopédia"><h2>Explorar</h2><p>Os pilares da Web</p><ul><li><a href="index.html"><span class="nav-index">01</span><span>HTML<small>Estrutura</small></span></a></li><li><a href="css.html" aria-current="page"><span class="nav-index">02</span><span>CSS<small>Apresentação</small></span></a></li><li><a href="javascript.html"><span class="nav-index">03</span><span>JavaScript<small>Comportamento</small></span></a></li></ul><div class="sidebar-note">Três linguagens, uma experiência. Aprenda como as peças da Web se conectam.</div></nav>
+    <aside class="anchors"><nav aria-label="Neste artigo"><h2>Neste artigo</h2><ol><li><a href="#fundamentos">Fundamentos</a></li><li><a href="#layout">Layout e responsividade</a></li><li><a href="#exemplo">Exemplo de estilos</a></li><li><a href="#referencias">Referências</a></li></ol></nav><p class="index-note">Conteúdo educacional · leitura livre</p></aside>
+    <main id="conteudo" tabindex="-1">
+      <article aria-labelledby="titulo">
+        <header class="article-head"><p class="eyebrow">DESENVOLVIMENTO WEB / APRESENTAÇÃO</p><h1 id="titulo">CSS<span class="dot">.</span></h1><p class="subtitle">A linguagem de estilos que transforma a estrutura em uma experiência visual.</p><div class="meta">ARTIGO 02 <span aria-hidden="true">·</span> GUIA INTRODUTÓRIO</div></header>
+        <p class="lead">CSS (Cascading Style Sheets) controla a apresentação dos documentos HTML. Com seletores e declarações, é possível definir cores, tipografia, espaçamento e a organização dos elementos em diferentes tamanhos de tela.</p>
+        <figure><img src="assets/img/css.svg" alt="Camadas de um elemento CSS: margem, borda e conteúdo, com preenchimento entre borda e conteúdo." width="800" height="310"><figcaption>Figura 1. Camadas de um elemento CSS: margem, borda e conteúdo, com preenchimento entre borda e conteúdo.</figcaption></figure>
+        <section aria-labelledby="fundamentos"><h2 id="fundamentos">Fundamentos</h2><p>Uma regra CSS é composta por um seletor e um bloco de declarações. Cada declaração possui uma propriedade e um valor. A cascata resolve conflitos entre declarações aplicáveis, considerando fatores como origem, importância, especificidade e ordem.</p></section><section aria-labelledby="layout"><h2 id="layout">Layout e responsividade</h2><p>O modelo de caixa descreve as dimensões de um elemento com conteúdo, preenchimento, borda e margem. Flexbox organiza elementos em uma dimensão; Grid oferece controle sobre linhas e colunas.</p><div class="table-wrap"><table><caption>Recursos de layout</caption><thead><tr><th scope="col">Recurso</th><th scope="col">Uso</th></tr></thead><tbody><tr><th scope="row">Flexbox</th><td>Alinhamento em uma direção.</td></tr><tr><th scope="row">Grid</th><td>Organização em linhas e colunas.</td></tr><tr><th scope="row">Media queries</th><td>Adaptação a condições da tela.</td></tr></tbody></table></div><p>Contraste, espaçamento e foco visível também fazem parte de uma interface acessível.</p></section><section aria-labelledby="exemplo"><h2 id="exemplo">Exemplo de estilos</h2><p>Uma regra simples para um layout adaptável:</p><pre><code>.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+a:focus-visible {
+  outline: 3px solid #175cb0;
+  outline-offset: 4px;
+}</code></pre></section>
+        <section aria-labelledby="referencias"><h2 id="referencias">Referências e leitura complementar</h2><ul class="refs"><li><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS">MDN: CSS</a></li><li><a href="https://www.w3.org/WAI/fundamentals/">W3C WAI: fundamentos de acessibilidade</a></li></ul></section>
+        <p class="back"><a href="#conteudo">Voltar ao início do artigo ↑</a></p>
+      </article>
+    </main>
+
+  </div>
+  <footer class="site-footer"><div><strong>WikiDev</strong><p>Projeto educacional independente · Formação HTML da DIO.</p></div><a href="https://github.com/digitalinnovationone/trilha-html-modulo-3">Repositório de referência</a></footer>
+</body>
+</html>

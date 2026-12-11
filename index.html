@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A linguagem de marcação que dá estrutura e significado às páginas da Web.">
+  <title>HTML | WikiDev</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span aria-hidden="true" class="brand-icon">W.</span><span>WikiDev<small>Enciclopédia da Web</small></span></a><span class="edition">EDIÇÃO 01 · FUNDAMENTOS</span></div></header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Artigos da enciclopédia"><h2>Explorar</h2><p>Os pilares da Web</p><ul><li><a href="index.html" aria-current="page"><span class="nav-index">01</span><span>HTML<small>Estrutura</small></span></a></li><li><a href="css.html"><span class="nav-index">02</span><span>CSS<small>Apresentação</small></span></a></li><li><a href="javascript.html"><span class="nav-index">03</span><span>JavaScript<small>Comportamento</small></span></a></li></ul><div class="sidebar-note">Três linguagens, uma experiência. Aprenda como as peças da Web se conectam.</div></nav>
+    <aside class="anchors"><nav aria-label="Neste artigo"><h2>Neste artigo</h2><ol><li><a href="#fundamentos">Fundamentos</a></li><li><a href="#semantica">Semântica e acessibilidade</a></li><li><a href="#exemplo">Exemplo de documento</a></li><li><a href="#referencias">Referências</a></li></ol></nav><p class="index-note">Conteúdo educacional · leitura livre</p></aside>
+    <main id="conteudo" tabindex="-1">
+      <article aria-labelledby="titulo">
+        <header class="article-head"><p class="eyebrow">DESENVOLVIMENTO WEB / ESTRUTURA</p><h1 id="titulo">HTML<span class="dot">.</span></h1><p class="subtitle">A linguagem de marcação que dá estrutura e significado às páginas da Web.</p><div class="meta">ARTIGO 01 <span aria-hidden="true">·</span> GUIA INTRODUTÓRIO</div></header>
+        <p class="lead">HTML (HyperText Markup Language) descreve a estrutura de documentos na Web. Seus elementos identificam títulos, parágrafos, links, imagens e outras partes de uma página. Ao escolher elementos de acordo com seu significado, criamos documentos mais compreensíveis para pessoas, navegadores e tecnologias assistivas.</p>
+        <figure><img src="assets/img/index.svg" alt="Um documento HTML dividido em cabeçalho, conteúdo principal e rodapé." width="800" height="310"><figcaption>Figura 1. Um documento HTML dividido em cabeçalho, conteúdo principal e rodapé.</figcaption></figure>
+        <section aria-labelledby="fundamentos"><h2 id="fundamentos">Fundamentos</h2><p>Um documento HTML é organizado em elementos, geralmente compostos por uma tag de abertura, conteúdo e uma tag de fechamento. Atributos adicionam informações, como o endereço de um link ou o texto alternativo de uma imagem.</p><p>O navegador interpreta o documento e constrói uma representação em árvore chamada <abbr title="Document Object Model">DOM</abbr>.</p></section><section aria-labelledby="semantica"><h2 id="semantica">Semântica e acessibilidade</h2><p>Elementos semânticos comunicam a função de cada parte do documento. A escolha correta facilita a navegação e a leitura por tecnologias assistivas.</p><div class="table-wrap"><table><caption>Elementos semânticos e suas funções</caption><thead><tr><th scope="col">Elemento</th><th scope="col">Função</th></tr></thead><tbody><tr><th scope="row"><code>header</code></th><td>Cabeçalho de uma página ou seção.</td></tr><tr><th scope="row"><code>nav</code></th><td>Conjunto de links de navegação.</td></tr><tr><th scope="row"><code>main</code></th><td>Conteúdo principal do documento.</td></tr><tr><th scope="row"><code>article</code></th><td>Conteúdo independente.</td></tr><tr><th scope="row"><code>footer</code></th><td>Rodapé de uma página ou seção.</td></tr></tbody></table></div><p>Use rótulos associados aos campos de formulários, títulos em ordem lógica e textos alternativos em imagens informativas.</p></section><section aria-labelledby="exemplo"><h2 id="exemplo">Exemplo de documento</h2><p>Uma estrutura básica pode ser escrita da seguinte forma:</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;pt-BR&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Minha página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;main&gt;
+    &lt;h1&gt;Olá, Web!&lt;/h1&gt;
+    &lt;p&gt;Meu primeiro documento.&lt;/p&gt;
+  &lt;/main&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></section>
+        <section aria-labelledby="referencias"><h2 id="referencias">Referências e leitura complementar</h2><ul class="refs"><li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">MDN: HTML</a></li><li><a href="https://www.w3.org/WAI/tutorials/page-structure/">W3C WAI: estrutura de páginas</a></li></ul></section>
+        <p class="back"><a href="#conteudo">Voltar ao início do artigo ↑</a></p>
+      </article>
+    </main>
+
+  </div>
+  <footer class="site-footer"><div><strong>WikiDev</strong><p>Projeto educacional independente · Formação HTML da DIO.</p></div><a href="https://github.com/digitalinnovationone/trilha-html-modulo-3">Repositório de referência</a></footer>
+</body>
+</html>

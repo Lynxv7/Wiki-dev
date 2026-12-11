@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A linguagem de programação que adiciona comportamento à Web.">
+  <title>JavaScript | WikiDev</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html"><span aria-hidden="true" class="brand-icon">W.</span><span>WikiDev<small>Enciclopédia da Web</small></span></a><span class="edition">EDIÇÃO 01 · FUNDAMENTOS</span></div></header>
+  <div class="layout">
+    <nav class="sidebar" aria-label="Artigos da enciclopédia"><h2>Explorar</h2><p>Os pilares da Web</p><ul><li><a href="index.html"><span class="nav-index">01</span><span>HTML<small>Estrutura</small></span></a></li><li><a href="css.html"><span class="nav-index">02</span><span>CSS<small>Apresentação</small></span></a></li><li><a href="javascript.html" aria-current="page"><span class="nav-index">03</span><span>JavaScript<small>Comportamento</small></span></a></li></ul><div class="sidebar-note">Três linguagens, uma experiência. Aprenda como as peças da Web se conectam.</div></nav>
+    <aside class="anchors"><nav aria-label="Neste artigo"><h2>Neste artigo</h2><ol><li><a href="#fundamentos">Fundamentos</a></li><li><a href="#dom">DOM e eventos</a></li><li><a href="#exemplo">Exemplo de interação</a></li><li><a href="#referencias">Referências</a></li></ol></nav><p class="index-note">Conteúdo educacional · leitura livre</p></aside>
+    <main id="conteudo" tabindex="-1">
+      <article aria-labelledby="titulo">
+        <header class="article-head"><p class="eyebrow">DESENVOLVIMENTO WEB / COMPORTAMENTO</p><h1 id="titulo">JavaScript<span class="dot">.</span></h1><p class="subtitle">A linguagem de programação que adiciona comportamento à Web.</p><div class="meta">ARTIGO 03 <span aria-hidden="true">·</span> GUIA INTRODUTÓRIO</div></header>
+        <p class="lead">JavaScript permite criar comportamentos dinâmicos em páginas Web. É usado para responder a eventos, validar dados, modificar o DOM e consumir APIs. A linguagem também pode ser executada fora do navegador em ambientes como Node.js.</p>
+        <figure><img src="assets/img/javascript.svg" alt="Fluxo de interação: um evento aciona JavaScript, que produz uma resposta." width="800" height="310"><figcaption>Figura 1. Fluxo de interação: um evento aciona JavaScript, que produz uma resposta.</figcaption></figure>
+        <section aria-labelledby="fundamentos"><h2 id="fundamentos">Fundamentos</h2><p>Variáveis armazenam referências a valores, funções organizam operações reutilizáveis e estruturas condicionais e laços controlam o fluxo de execução.</p><div class="table-wrap"><table><caption>Conceitos essenciais de JavaScript</caption><thead><tr><th scope="col">Conceito</th><th scope="col">Aplicação</th></tr></thead><tbody><tr><th scope="row"><code>const</code></th><td>Declara uma ligação que não pode ser reatribuída.</td></tr><tr><th scope="row"><code>let</code></th><td>Declara uma variável com escopo de bloco.</td></tr><tr><th scope="row"><code>function</code></th><td>Define uma função.</td></tr><tr><th scope="row"><code>async / await</code></th><td>Trabalha com promessas de forma sequencial na sintaxe.</td></tr></tbody></table></div></section><section aria-labelledby="dom"><h2 id="dom">DOM e eventos</h2><p>O DOM representa o documento como uma árvore de objetos. JavaScript pode consultar elementos e responder a eventos como cliques e alterações de campos. Prefira elementos HTML nativos, como botões, para manter a interação por teclado.</p><p>Ao atualizar conteúdo, preserve a ordem de foco e forneça mensagens claras quando necessário.</p></section><section aria-labelledby="exemplo"><h2 id="exemplo">Exemplo de interação</h2><p>O código abaixo ilustra um evento de clique em um botão existente no documento.</p><pre><code>const botao = document.querySelector(&quot;button&quot;);
+
+botao.addEventListener(&quot;click&quot;, () =&gt; {
+  console.log(&quot;Botão acionado!&quot;);
+});</code></pre></section>
+        <section aria-labelledby="referencias"><h2 id="referencias">Referências e leitura complementar</h2><ul class="refs"><li><a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript">MDN: JavaScript</a></li><li><a href="https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model">MDN: DOM</a></li></ul></section>
+        <p class="back"><a href="#conteudo">Voltar ao início do artigo ↑</a></p>
+      </article>
+    </main>
+
+  </div>
+  <footer class="site-footer"><div><strong>WikiDev</strong><p>Projeto educacional independente · Formação HTML da DIO.</p></div><a href="https://github.com/digitalinnovationone/trilha-html-modulo-3">Repositório de referência</a></footer>
+</body>
+</html>
